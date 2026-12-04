@@ -1,0 +1,6 @@
+{
+  "name": "Live Gist HUD — Hindi & English",
+  "description": "Smart glasses live conversational gist HUD for elderly users with low vision and hearing loss, distilling spoken English, Hindi, and Hinglish into ultra-concise summaries.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
